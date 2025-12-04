@@ -1,0 +1,38 @@
+# Fichiers de configuration sensibles
+config/database.php
+
+# Sauvegardes
+backups/
+*.sql
+*.csv
+
+# Logs
+*.log
+logs/
+
+# Fichiers temporaires
+*.tmp
+*.temp
+
+# Fichiers système
+.DS_Store
+Thumbs.db
+
+# Fichiers de test
+test_install.php
+
+# Cache
+cache/
+tmp/
+
+# Uploads (si ajoutés plus tard)
+uploads/
+
+# Fichiers IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Fichiers de session PHP
+sessions/
